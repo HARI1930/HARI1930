@@ -8,7 +8,7 @@
 
 ### 👋 Hi, I'm Hari Pavan
 
-I'm an **Embedded Mobility Software Engineer at Bosch Global Software Technologies**. I build safety-critical automotive firmware, ADAS video features and autonomous robots, from low-level drivers up to Edge AI.
+I'm an **ADAS Developer at Bosch Global Software Technologies** (previously Embedded Software Engineer, 2023–2026). I build safety-critical automotive firmware, ADAS video features and autonomous robots, from low-level drivers up to Edge AI.
 
 - 🚗 Built and shipped the **Event Data Recorder (EDR) and AEB-EDR** features on Bosch's **MPC4** camera platform for global OEMs (BYD, Isuzu)
 - 🤖 **Robotics Project Lead** on a dual-arm sign-language interpreter (ROS 2 · Gazebo · Jetson)
@@ -46,9 +46,12 @@ I'm an **Embedded Mobility Software Engineer at Bosch Global Software Technologi
 | 2024 | 🥇 Medal of Excellence, IndiaSkills National (Industry 4.0) |
 | 2022 | 🥈 Silver Medal, Mechatronics, Andhra Pradesh State Skills |
 
-### 📌 Featured repos
+### 🚀 Live projects
 
-- **[Farbiq-AI](https://github.com/HARI1930/Farbiq-AI)**: AI laundry & clothing-care advisor with a live ESP8266 washer digital twin · [live demo](https://fabriq.onrender.com)
-- **[PixelActuate_Hub](https://github.com/HARI1930/PixelActuate_Hub)**: the site for my STEM robotics venture
+| Project | What it is | Try it |
+|---|---|---|
+| **Fabriq AI** | AI laundry & clothing-care advisor: Gemini Vision garment scanning + a live ESP8266 washer digital twin. 🥈 Runner-Up, Bosch AI-Kindle Hackathon 2026 | [▶ Open live app](https://fabriq.onrender.com) |
+| **PixelActuate Hub** | My STEM venture: hands-on robotics, automation, Physics & Math for Class 6–10 students | [▶ Visit website](https://hari1930.github.io/PixelActuate_Hub/) |
+| **Interactive Portfolio** | NIRA AI assistant, live AEB + EDR simulator, chess puzzles, projects & awards | [▶ Explore](https://hari1930.github.io) |
 
 <p align="center"><i>Open to opportunities in ADAS, Edge AI and robotics. <a href="https://hari1930.github.io">Let's build something.</a></i></p>
